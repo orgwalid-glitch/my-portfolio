@@ -23,4 +23,9 @@ export const projects = [
     description: "Live weather by city, with loading and error states.",
     url: siteUrl,
   },
+  {
+  title: "Wejdan",
+  description: "A website I built.",
+  url: "https://wejdan.infinityfreeapp.com/",
+},
 ];
