@@ -4,17 +4,23 @@ export const profile = {
   bio: "I build fast and clean user interfaces.",
   email: "org.walid@gmail.com",
 };
+
+const siteUrl = "https://my-portfolio-eight-mauve-80.vercel.app";
+
 export const projects = [
-  { title: "Todo App", description: "Add, delete and filter tasks.", url: "#" },
-  { title: "Weather App", description: "Live weather with loading and error states.", url: "#" },
   {
-  title: "Todo App",
-  description: "Add and delete tasks, saved in localStorage.",
-  url: "#",
-},
-{
-  title: "Weather App",
-  description: "Live weather by city, with loading and error states.",
-  url: "#",
-},
+    title: "Personal Portfolio",
+    description: "My personal website, built with React and Vite.",
+    url: siteUrl,
+  },
+  {
+    title: "Todo App",
+    description: "Add and delete tasks, saved in localStorage.",
+    url: siteUrl,
+  },
+  {
+    title: "Weather App",
+    description: "Live weather by city, with loading and error states.",
+    url: siteUrl,
+  },
 ];
