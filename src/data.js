@@ -8,11 +8,11 @@ export const profile = {
 const siteUrl = "https://my-portfolio-eight-mauve-80.vercel.app";
 
 export const projects = [
-  {
-    title: "Personal Portfolio",
-    description: "My personal website, built with React and Vite.",
-    url: siteUrl,
-  },
+{
+  title: "React Quiz",
+  description: "A quiz app with live questions from an API, a per-question timer, difficulty levels and a saved best score.",
+  url: "https://react-quiz-chi-one.vercel.app",
+},
   {
     title: "Todo App",
     description: "Add and delete tasks, saved in localStorage.",
